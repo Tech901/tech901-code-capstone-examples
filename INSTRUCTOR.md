@@ -194,6 +194,7 @@ uv sync              # makes .venv match that stage's packages
 - **Watchdog tip in the terminal** (`pip install watchdog`): harmless; it only speeds up auto-reload. If you want it, run `uv add --dev watchdog`, never pip.
 - **Stuck at "Welcome to Streamlit! ... Email:"** on a first run: this repo's `.streamlit/config.toml` sets `showEmailPrompt = false` and `gatherUsageStats = false` to prevent it. If a student's own project hits it, they can press Enter to skip it, or copy that file.
 - **"Help agents write better Streamlit apps?" message:** just an ad in the startup output; ignore it.
+- **New `.agents/` and `.claude/` folders appear:** Streamlit 1.68 offers to install an "agent skill" when it detects an AI coding tool on the machine, and creates symlinks into `.venv`. They're harmless and git-ignored on `main`; delete them if you like.
 
 ---
 

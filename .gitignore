@@ -11,3 +11,8 @@ wheels/
 
 # The demo database. Each person makes their own with `uv run python seed.py`.
 items.db
+
+# Streamlit 1.68+ may add "agent skill" symlinks here when an AI coding
+# tool is installed on the machine. They point into .venv, so never commit them.
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit
