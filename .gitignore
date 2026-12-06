@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment (uv creates and manages this; never commit it)
+.venv
+
+# The demo database. Each person makes their own with `uv run python seed.py`.
+items.db
