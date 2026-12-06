@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi[standard]>=0.165.2",
+    "toga>=0.5.7",
 ]
 
 [dependency-groups]
