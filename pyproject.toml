@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "One core, three interfaces: an expense tracker for the Tech901 Code 1.0 capstone kickoff"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.165.2",
+]
 
 [dependency-groups]
 dev = [
