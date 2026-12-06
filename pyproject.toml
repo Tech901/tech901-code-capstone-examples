@@ -5,3 +5,12 @@ description = "One core, three interfaces: an expense tracker for the Tech901 Co
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+# Lets tests do "import core" even though core.py sits in the project root.
+pythonpath = ["."]
