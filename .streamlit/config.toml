@@ -1,0 +1,9 @@
+# Streamlit settings for this project (read when you run `streamlit run` from this folder).
+
+[server]
+# Skip the "Welcome to Streamlit! Email:" prompt on a student's first run.
+showEmailPrompt = false
+
+[browser]
+# Don't send usage statistics to Streamlit.
+gatherUsageStats = false
