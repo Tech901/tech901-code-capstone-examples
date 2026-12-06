@@ -95,6 +95,7 @@ pyproject.toml     project settings and the list of packages we depend on
 uv.lock            exact versions of every package (written by uv)
 .python-version    which Python version uv should use
 INSTRUCTOR.md      teaching notes: timing, live-coding order, common errors
+extras/            optional extra demo (pygame event loop)
 ```
 
 ## What are pyproject.toml, uv.lock and .venv?
@@ -105,3 +106,12 @@ INSTRUCTOR.md      teaching notes: timing, live-coding order, common errors
 - Commit the first two to git; never commit `.venv`, because anyone can rebuild it with `uv sync`.
 
 
+## Optional extra: pygame event loop
+
+`extras/pygame_loop.py` shows a game-style event loop (move a square with the arrow keys).
+pygame is in an optional dependency group, so plain `uv sync` skips it. Install it explicitly:
+
+```bash
+uv sync --group extras
+uv run python extras/pygame_loop.py
+```
